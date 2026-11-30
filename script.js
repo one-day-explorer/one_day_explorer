@@ -74,10 +74,6 @@ const visitedCountries = {
         storyId: "story-kuwait",
         title: "Kuwait"
     },
-    Kyrgyzstan: {
-        storyId: "story-kyrgyzstan",
-        title: "Kyrgyzstan"
-    },
     Liechtenstein: {
         storyId: "story-liechtenstein",
         title: "Liechtenstein"
@@ -162,7 +158,6 @@ const countryRegions = {
     "Ivory Coast": "africa",
     Kosovo: "europe",
     Kuwait: "asia",
-    Kyrgyzstan: "asia",
     Liechtenstein: "europe",
     Luxembourg: "europe",
     Malta: "europe",
